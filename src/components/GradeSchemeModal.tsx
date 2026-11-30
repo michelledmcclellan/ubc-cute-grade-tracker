@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type SyntheticEvent } from "react";
 import { DEFAULT_UBC_SCHEME, type GradeTier, type GradeScheme } from "../grades";
 
 interface GradeSchemeModalProps {
@@ -40,7 +40,7 @@ export function GradeSchemeModal({
         setRows((prev) => prev.filter((_, i) => i !== index));
     };
 
-    const handleSubmit = (e: React.FormEvent) => {
+    const handleSubmit = (e: SyntheticEvent<HTMLFormElement>) => {
         e.preventDefault();
         const cleaned = rows
             .filter((r) => r.letter.trim() !== '')

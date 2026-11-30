@@ -233,9 +233,11 @@ export default function App() {
         </pre>
         <div className="header-text">
           <div className="title-banner">
-            {'┌──────────────────────────────┐\n'}
-            {'│ ✿ UBC GRADE ESTIMATOR ✿      │\n'}
-            {'└──────────────────────────────┘'}
+            <span className="banner-edge">┌──────────────────────────────┐</span>
+            <span className="banner-edge">│</span>
+            <span className="banner-center">✿ UBC GRADE ESTIMATOR ✿</span>
+            <span className="banner-edge">│</span>
+            <span className="banner-edge">└──────────────────────────────┘</span>
           </div>
           <div className="speech-bubble">
             <span className="bubble-arrow">⟢ </span>

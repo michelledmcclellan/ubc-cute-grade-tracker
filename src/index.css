@@ -185,10 +185,23 @@ body {
 }
 
 .title-banner {
+  display: inline-grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  width: fit-content;
   font-size: 0.85rem;
   line-height: 1.15;
   font-weight: 700;
-  white-space: pre;
+}
+
+.banner-edge:first-child,
+.banner-edge:last-child {
+  grid-column: 1 / -1;
+}
+
+.banner-center {
+  text-align: center;
+  padding: 0 0.5rem;
 }
 
 .speech-bubble {
