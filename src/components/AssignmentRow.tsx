@@ -125,6 +125,7 @@ export function AssignmentRow({
                     placeholder="--"
                     readOnly={Boolean(row.isHidden || hasSubItems)}
                     aria-label={row.isHidden ? 'Grade hidden' : 'Grade percentage'}
+                    min={0}
                     value={
                         row.isHidden
                             ? '⟢ ฅ՞•ﻌ•՞ฅ'
@@ -145,6 +146,7 @@ export function AssignmentRow({
                         type="number"
                         placeholder="0"
                         value={row.weight}
+                        min={0}
                         onChange={(e) =>
                             onChange(row.id, 'weight', e.target.value)
                         }
@@ -228,6 +230,7 @@ export function AssignmentRow({
                                         />
                                         <input
                                             type={row.isHidden ? 'text' : 'number'}
+                                            min={0}
                                             className={row.isHidden ? 'is-hidden' : ''}
                                             placeholder="--"
                                             readOnly={Boolean(row.isHidden)}
